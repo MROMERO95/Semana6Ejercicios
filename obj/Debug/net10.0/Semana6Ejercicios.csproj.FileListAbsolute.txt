@@ -1,0 +1,14 @@
+C:\Users\LENOVO\Documents\C#Proyectos\Semana6Ejercicios\bin\Debug\net10.0\Semana6Ejercicios.exe
+C:\Users\LENOVO\Documents\C#Proyectos\Semana6Ejercicios\bin\Debug\net10.0\Semana6Ejercicios.deps.json
+C:\Users\LENOVO\Documents\C#Proyectos\Semana6Ejercicios\bin\Debug\net10.0\Semana6Ejercicios.runtimeconfig.json
+C:\Users\LENOVO\Documents\C#Proyectos\Semana6Ejercicios\bin\Debug\net10.0\Semana6Ejercicios.dll
+C:\Users\LENOVO\Documents\C#Proyectos\Semana6Ejercicios\bin\Debug\net10.0\Semana6Ejercicios.pdb
+C:\Users\LENOVO\Documents\C#Proyectos\Semana6Ejercicios\obj\Debug\net10.0\Semana6Ejercicios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Documents\C#Proyectos\Semana6Ejercicios\obj\Debug\net10.0\Semana6Ejercicios.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Documents\C#Proyectos\Semana6Ejercicios\obj\Debug\net10.0\Semana6Ejercicios.AssemblyInfo.cs
+C:\Users\LENOVO\Documents\C#Proyectos\Semana6Ejercicios\obj\Debug\net10.0\Semana6Ejercicios.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\C#Proyectos\Semana6Ejercicios\obj\Debug\net10.0\Semana6Ejercicios.dll
+C:\Users\LENOVO\Documents\C#Proyectos\Semana6Ejercicios\obj\Debug\net10.0\refint\Semana6Ejercicios.dll
+C:\Users\LENOVO\Documents\C#Proyectos\Semana6Ejercicios\obj\Debug\net10.0\Semana6Ejercicios.pdb
+C:\Users\LENOVO\Documents\C#Proyectos\Semana6Ejercicios\obj\Debug\net10.0\Semana6Ejercicios.genruntimeconfig.cache
+C:\Users\LENOVO\Documents\C#Proyectos\Semana6Ejercicios\obj\Debug\net10.0\ref\Semana6Ejercicios.dll
